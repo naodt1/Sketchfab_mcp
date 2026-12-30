@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "sketchfab": { "type": "stdio", "command": "node", "args": ["tools/sketchfab_mcp.mjs"] }
+  }
+}
